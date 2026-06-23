@@ -1,0 +1,5 @@
+[11:08:14 INFO] GET https://demoqa.com/BookStore/v1/Books
+[11:08:14 INFO] Response: 200
+[11:08:14 INFO] GET https://demoqa.com/BookStore/v1/Book?ISBN=9781449325862
+[11:08:14 INFO] Response: 200
+[11:08:14 INFO] [SUITE END] tests/api/tests/test_bookstore_api.py::TestBookstoreApi

@@ -1,0 +1,2 @@
+[11:08:14 INFO] [TEST START] tests/ui/tests/test_login.py::TestLogin::test_login_page_has_correct_title
+[11:08:17 INFO] [TEST END] tests/ui/tests/test_login.py::TestLogin::test_login_page_has_correct_title — PASSED

@@ -1,0 +1,3 @@
+[11:08:13 INFO] [SUITE START] tests/api/tests/test_bookstore_api.py::TestBookstoreApi
+[11:08:13 INFO] GET https://demoqa.com/BookStore/v1/Books
+[11:08:14 INFO] Response: 200

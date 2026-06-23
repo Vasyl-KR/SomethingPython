@@ -1,0 +1,2 @@
+[11:08:17 INFO] [TEST START] tests/ui/tests/test_login.py::TestLogin::test_login_with_invalid_credentials_shows_error
+[11:08:22 INFO] [TEST END] tests/ui/tests/test_login.py::TestLogin::test_login_with_invalid_credentials_shows_error — PASSED

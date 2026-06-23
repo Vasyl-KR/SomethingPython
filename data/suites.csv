@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","271","GET /Book by ISBN returns correct book","tests.api.tests","2026-06-23","passed","2026-06-23","TestBookstoreApi","API","",""
+"","1663","Login page title is correct","tests.ui.tests","2026-06-23","passed","2026-06-23","TestLogin","UI","",""
+"","4800","Login with invalid credentials shows error","tests.ui.tests","2026-06-23","passed","2026-06-23","TestLogin","UI","",""
+"","133","GET /Books returns books with titles","tests.api.tests","2026-06-23","passed","2026-06-23","TestBookstoreApi","API","",""
+"","484","GET /Books returns non-empty list","tests.api.tests","2026-06-23","passed","2026-06-23","TestBookstoreApi","API","",""
